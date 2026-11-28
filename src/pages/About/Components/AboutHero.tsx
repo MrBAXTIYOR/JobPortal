@@ -7,15 +7,13 @@ const AboutHero: React.FC = () => {
     <div className="grid lg:grid-cols-2 gap-24 mt-12">
       <div className="space-y-6">
         <div className="space-y-4">
-          <p className="text-blue-600 font-medium">Who we are</p>
-          <h2 className="text-4xl font-bold text-gray-900 leading-tight">
-            We're highly skilled and professionals team.
+          <p className="text-blue-600 font-medium" aria-label="Who we are section">Who we are</p>
+          <h2 className="text-4xl font-bold text-gray-900 leading-tight" id="about-hero-heading">
+            We're a highly skilled and professional team.
           </h2>
         </div>
         <p className="text-gray-600 leading-relaxed">
-          Praesent non sem facilisis, hendrerit nisi vitae, volutpat quam.
-          Aliquam metus mauris, semper eu eros vitae, blandit tristique metus.
-          Vestibulum maximus nec justo sed maximus.
+          Praesent non sem facilisis, hendrerit nisi vitae, volutpat quam. Aliquam metus mauris, semper eu eros vitae, blandit tristique metus. Vestibulum maximus nec justo sed maximus.
         </p>
       </div>
       <div className="space-y-8">
@@ -23,49 +21,53 @@ const AboutHero: React.FC = () => {
           icon={<Briefcase className="w-6 h-6 text-blue-600" />}
           value="1,75,324"
           label="Live Job"
+          aria-label="Live job statistics"
         />
         <StatCard
           icon={<Building2 className="w-6 h-6 text-blue-600" />}
           value="97,354"
           label="Companies"
+          aria-label="Companies statistics"
         />
         <StatCard
           icon={<Users className="w-6 h-6 text-blue-600" />}
           value="38,47,154"
           label="Candidates"
+          aria-label="Candidates statistics"
         />
       </div>
       <div className="lg:col-span-2 mt-6">
         <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4 justify-items-center">
+          <img src="" alt="Logo 1" className="h-8 object-contain opacity-50" />
           <img
-            src="https://upload.wikimedia.org/wikipedia/commons/a/a9/Amazon_logo.svg"
-            alt="Amazon Logo"
-            className="h-8 object-contain opacity-50"
-          />
-          <img
-            src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg"
+            src=""
             alt="Google Logo"
             className="h-8 object-contain opacity-50"
+            aria-label="Google logo"
           />
           <img
-            src="https://upload.wikimedia.org/wikipedia/commons/4/4a/Apple_logo_black.svg"
+            src=""
             alt="Apple Logo"
             className="h-8 object-contain opacity-50"
+            aria-label="Apple logo"
           />
           <img
-            src="https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg"
+            src=""
             alt="IBM Logo"
             className="h-8 object-contain opacity-50"
+            aria-label="IBM logo"
           />
           <img
-            src="https://upload.wikimedia.org/wikipedia/commons/e/e8/Samsung_Logo.svg"
+            src=""
             alt="Samsung Logo"
             className="h-8 object-contain opacity-50"
+            aria-label="Samsung logo"
           />
           <img
-            src="https://upload.wikimedia.org/wikipedia/commons/3/31/Intel_Logo_%282020%29.svg"
+            src=""
             alt="Intel Logo"
             className="h-8 object-contain opacity-50"
+            aria-label="Intel logo"
           />
         </div>
       </div>

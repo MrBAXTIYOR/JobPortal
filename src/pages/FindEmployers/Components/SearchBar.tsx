@@ -1,7 +1,6 @@
 import {
   Search,
   MapPin,
-  SlidersHorizontalIcon,
   LocateFixed,
 } from 'lucide-react';
 

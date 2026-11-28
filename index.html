@@ -1,10 +1,50 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
   <head>
+    <!-- SEO Meta Tags -->
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Vite + React + TS</title>
+    <meta name="description" content="Find your dream job or hire top talent through our job portal. Explore job opportunities, post job listings, and connect with employers." />
+    <meta name="keywords" content="job portal, job listings, employment, job search, hire talent, post jobs, job opportunities" />
+    <meta name="robots" content="index, follow" />
+    <meta property="og:title" content="Job Portal - Find Jobs & Hire Talent" />
+    <meta property="og:description" content="Explore job opportunities, post job listings, and hire the best talent on our job portal." />
+    <meta property="og:image" content="https://yourplatform.com/assets/job-portal-image.jpg" />
+    <meta property="og:url" content="https://yourplatform.com" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Job Portal - Find Jobs & Hire Talent" />
+    <meta name="twitter:description" content="Discover the best job opportunities or hire top talent with our job portal. Get started now!" />
+    <meta name="twitter:image" content="https://yourplatform.com/assets/job-portal-image.jpg" />
+    
+    <!-- Schema.org JobPosting Structured Data -->
+    <script type="application/ld+json">
+      {
+        "@context": "http://schema.org",
+        "@type": "JobPosting",
+        "title": "Software Engineer",
+        "description": "A job opening for a Software Engineer.",
+        "url": "https://yourplatform.com/job/software-engineer",
+        "hiringOrganization": {
+          "@type": "Organization",
+          "name": "Your Platform",
+          "sameAs": "https://yourplatform.com"
+        },
+        "jobLocation": {
+          "@type": "Place",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "123 Job St.",
+            "addressLocality": "City",
+            "addressRegion": "State",
+            "postalCode": "12345",
+            "addressCountry": "Country"
+          }
+        }
+      }
+    </script>
+
+    <title>Job Portal - Find Jobs & Hire Talent</title>
   </head>
   <body>
     <div id="root"></div>

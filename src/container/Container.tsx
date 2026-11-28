@@ -7,7 +7,11 @@ interface ContainerProps {
 
 const Container = ({ children, className = '' }: ContainerProps) => {
   return (
-    <div className={`max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 ${className}`}>
+    <div
+      role="region"
+      aria-label="Main content"
+      className={`max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 ${className}`}
+    >
       {children}
     </div>
   );

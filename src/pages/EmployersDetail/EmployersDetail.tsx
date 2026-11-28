@@ -21,7 +21,7 @@ const EmployersDetail = () => {
       {/* Hero Image */}
       <div className="relative h-[300px] w-full">
         <img
-          src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7"
+          src=""
           alt="Instagram Background"
           className="w-full h-full object-cover"
         />

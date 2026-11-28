@@ -1,16 +1,17 @@
 import { ArrowRight } from "lucide-react";
+
 interface BlogPost {
-    id: number;
-    title: string;
-    description: string;
-    image: string;
-  }
-  
+  id: number;
+  title: string;
+  description: string;
+  image: string;
+}
+
 const BlogCardDetail = ({ post }: { post: BlogPost }) => (
   <div className="bg-white rounded-lg overflow-hidden shadow-lg transition-transform duration-300 hover:scale-105">
     <img
-      src={post.image}
-      alt={post.title}
+      src={post.image} // Dynamically setting the image src
+      alt={post.title} // Descriptive alt text
       className="w-full h-48 object-cover"
     />
     <div className="p-6">

@@ -17,7 +17,7 @@ const NotFound = () => {
         </div>
         <div className="relative w-full max-w-md">
           <img
-            src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-a7WpVmRKISWsbSraao0BMse4vx644c.png"
+            src=""
             alt="404 illustration"
           />
         </div>

@@ -34,7 +34,7 @@ const JobList = () => {
                 <td className="px-4 py-3">
                   <div className="flex items-center space-x-3">
                     <img
-                      src={job.logo}
+                      src=""
                       alt={job.company}
                       className="w-10 h-10 rounded"
                     />

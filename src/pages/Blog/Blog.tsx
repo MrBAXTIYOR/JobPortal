@@ -79,7 +79,7 @@ const Blog = () => {
               {[1, 2, 3].map((i) => (
                 <div key={i} className="flex gap-3">
                   <img
-                    src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=100&h=100&q=80"
+                    src=""
                     alt="Post thumbnail"
                     className="w-16 h-16 object-cover rounded"
                   />
@@ -102,7 +102,7 @@ const Blog = () => {
               {[...Array(6)].map((_, i) => (
                 <img
                   key={i}
-                  src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=150&h=150&q=80"
+                  src=""
                   alt={`Gallery image ${i + 1}`}
                   className="w-full h-20 object-cover rounded"
                 />

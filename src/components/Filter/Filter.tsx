@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { X } from 'lucide-react';
 
-const Filter = ({isFilter}: any) => {
+const Filter = ({ isFilter }: any) => {
   const [salary, setSalary] = useState([70000, 120000]);
   const [activeFilters, setActiveFilters] = useState([
     { id: 1, label: 'UI/UX', type: 'search' },
@@ -30,6 +30,7 @@ const Filter = ({isFilter}: any) => {
     'Temporary',
     'Contract Base',
   ];
+
   const salaryRanges = [
     '$10 - $100',
     '$100 - $1,000',
@@ -41,6 +42,11 @@ const Filter = ({isFilter}: any) => {
   const removeFilter = (id: number) => {
     setActiveFilters(activeFilters.filter((filter) => filter.id !== id));
   };
+
+  const handleApplyFilter = () => {
+    // Handle the filter application logic, like passing the filter values to a parent component.
+  };
+
   return (
     <div className="absolute top-0 z-10">
       <div className="filter brightness-100">
@@ -49,7 +55,10 @@ const Filter = ({isFilter}: any) => {
             <div className="p-6">
               <div className="flex items-center justify-between mb-4">
                 <h2 className="text-lg font-semibold">Filters</h2>
-                <button className="text-blue-500 hover:text-blue-600" onClick={isFilter}>
+                <button
+                  className="text-blue-500 hover:text-blue-600"
+                  onClick={isFilter}
+                >
                   <X size={20} />
                 </button>
               </div>
@@ -83,10 +92,10 @@ const Filter = ({isFilter}: any) => {
                     <div
                       key={index}
                       className={`flex items-center px-3 py-2 rounded-md cursor-pointer hover:bg-gray-50 ${
-                        industry === 'Business'
-                          ? 'bg-blue-50 text-blue-600'
-                          : ''
+                        industry === 'Business' ? 'bg-blue-50 text-blue-600' : ''
                       }`}
+                      role="button"
+                      aria-label={`Select industry: ${industry}`}
                     >
                       <span className="text-sm">{industry}</span>
                     </div>
@@ -105,6 +114,7 @@ const Filter = ({isFilter}: any) => {
                         name="jobType"
                         className="form-radio text-blue-600"
                         defaultChecked={type === 'Full Time'}
+                        aria-label={`Select job type: ${type}`}
                       />
                       <span className="text-sm">{type}</span>
                     </label>
@@ -125,6 +135,7 @@ const Filter = ({isFilter}: any) => {
                       setSalary([salary[0], parseInt(e.target.value)])
                     }
                     className="w-full h-2 bg-blue-100 rounded-lg appearance-none cursor-pointer"
+                    aria-label="Select salary range"
                   />
                   <div className="flex justify-between mt-2">
                     <span className="text-sm text-gray-600">
@@ -137,10 +148,7 @@ const Filter = ({isFilter}: any) => {
                 </div>
                 <div className="space-y-2 mt-4">
                   {salaryRanges.map((range, index) => (
-                    <div
-                      key={index}
-                      className="flex items-center px-3 py-2 text-sm"
-                    >
+                    <div key={index} className="flex items-center px-3 py-2 text-sm">
                       {range}
                     </div>
                   ))}
@@ -157,8 +165,10 @@ const Filter = ({isFilter}: any) => {
               </div>
 
               {/* Apply Filter Button */}
-
-              <button className="w-full bg-blue-600 text-white py-3 rounded-lg hover:bg-blue-700 transition-colors">
+              <button
+                className="w-full bg-blue-600 text-white py-3 rounded-lg hover:bg-blue-700 transition-colors"
+                onClick={handleApplyFilter}
+              >
                 Apply Filter
               </button>
             </div>
@@ -168,4 +178,5 @@ const Filter = ({isFilter}: any) => {
     </div>
   );
 };
+
 export default Filter;

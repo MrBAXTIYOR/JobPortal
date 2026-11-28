@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 
 const ForgotPasswordForm = () => {
   const [email, setEmail] = useState('');
-  const [isLoading, setIsLoading] = useState(false);
+  const [isLoading] = useState(false);
 
   const handleSubmit = async (e: React.FormEvent) => {};
 

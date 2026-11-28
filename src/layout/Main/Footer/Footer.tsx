@@ -48,16 +48,16 @@ const Footer = () => {
               © 2021 Jobpilot - Job Portal. All rights Reserved
             </p>
             <div className="flex space-x-4">
-              <a href="#" className="hover:text-white transition-colors">
+              <a href="https://facebook.com/yourpage" target="_blank" aria-label="Facebook" className="hover:text-white transition-colors">
                 <Facebook className="w-5 h-5" />
               </a>
-              <a href="#" className="hover:text-white transition-colors">
+              <a href="https://youtube.com/yourchannel" target="_blank" aria-label="YouTube" className="hover:text-white transition-colors">
                 <Youtube className="w-5 h-5" />
               </a>
-              <a href="#" className="hover:text-white transition-colors">
+              <a href="https://instagram.com/yourprofile" target="_blank" aria-label="Instagram" className="hover:text-white transition-colors">
                 <Instagram className="w-5 h-5" />
               </a>
-              <a href="#" className="hover:text-white transition-colors">
+              <a href="https://twitter.com/yourhandle" target="_blank" aria-label="Twitter" className="hover:text-white transition-colors">
                 <Twitter className="w-5 h-5" />
               </a>
             </div>
@@ -67,4 +67,5 @@ const Footer = () => {
     </footer>
   );
 };
+
 export default Footer;

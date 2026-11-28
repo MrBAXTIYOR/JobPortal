@@ -2,8 +2,8 @@ const BlogCard = () => {
   return (
     <article className="bg-white mt-4 rounded-lg overflow-hidden flex flex-col md:flex-row">
       <img
-        src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=800&q=80"
-        alt="Blog post image"
+        src=""
+        alt="A descriptive image of the blog post topic" // Add a relevant description for the image
         className="w-full md:w-72 h-48 md:h-auto object-cover"
       />
       <div className="p-6">
@@ -25,7 +25,7 @@ const BlogCard = () => {
                 strokeLinejoin="round"
               />
             </svg>
-            <span>Nov 12, 2021</span>
+            <time dateTime="2021-11-12">Nov 12, 2021</time> {/* Added time element */}
           </div>
           <div className="flex items-center gap-2">
             <svg className="w-4 h-4" viewBox="0 0 16 16" fill="none">
@@ -60,6 +60,7 @@ const BlogCard = () => {
         <a
           href="#"
           className="text-blue-600 hover:text-blue-700 font-medium inline-flex items-center"
+          aria-label="Read more about the blog post"
         >
           Read more
           <svg className="w-4 h-4 ml-1" viewBox="0 0 16 16" fill="none">
@@ -76,4 +77,5 @@ const BlogCard = () => {
     </article>
   );
 };
+
 export default BlogCard;

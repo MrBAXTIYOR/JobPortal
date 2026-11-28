@@ -57,7 +57,7 @@ function BlogDetail() {
 
               <div className="flex flex-wrap items-center space-x-4 px-6 py-4">
                 <img
-                  src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-1.2.1&auto=format&fit=facearea&facepad=2&w=32&h=32&q=80"
+                  src=""
                   alt="Author"
                   className="w-10 h-10 rounded-full"
                 />
@@ -75,7 +75,7 @@ function BlogDetail() {
               </div>
 
               <img
-                src="https://images.unsplash.com/photo-1561070791-2526d30994b5?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+                src=""
                 alt="Blog header"
                 className="w-full h-80 object-cover"
               />
@@ -130,7 +130,7 @@ function BlogDetail() {
                       className="relative group overflow-hidden rounded-lg"
                     >
                       <img
-                        src={item.image}
+                        src=""
                         alt={item.title}
                         className="w-full h-48 object-cover"
                       />
@@ -180,7 +180,7 @@ function BlogDetail() {
                   {/* New Comment Input */}
                   <div className="flex gap-4 mb-8">
                     <img
-                      src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&h=100&fit=crop"
+                      src=""
                       alt="Current user"
                       className="w-10 h-10 rounded-full object-cover"
                     />
@@ -264,7 +264,7 @@ function BlogDetail() {
                 {recentPosts.map((post) => (
                   <div key={post.id} className="flex space-x-4">
                     <img
-                      src={post.image}
+                      src=""
                       alt=""
                       className="w-20 h-20 rounded-lg object-cover"
                     />
@@ -293,7 +293,7 @@ function BlogDetail() {
                 {galleryImages.map((image, index) => (
                   <img
                     key={index}
-                    src={image}
+                    src=""
                     className="w-full h-24 object-cover rounded-lg"
                   />
                 ))}

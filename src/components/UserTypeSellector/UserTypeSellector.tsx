@@ -1,4 +1,3 @@
-import React from 'react';
 import { User, Building } from 'lucide-react';
 
 type UserType = 'candidate' | 'employer';
@@ -21,6 +20,8 @@ const UserTypeSelector = ({
             ? 'bg-blue-800 text-white shadow-sm'
             : 'hover:bg-gray-200'
         }`}
+        disabled={selectedType === 'candidate'}
+        aria-label="Select Candidate"
       >
         <User className="h-5 w-5" />
         <span>Candidate</span>
@@ -32,9 +33,11 @@ const UserTypeSelector = ({
             ? 'bg-blue-800 text-white shadow-sm'
             : 'hover:bg-gray-200'
         }`}
+        disabled={selectedType === 'employer'}
+        aria-label="Select Employer"
       >
         <Building className="h-5 w-5" />
-        <span>Employers</span>
+        <span>Employer</span>
       </button>
     </div>
   );

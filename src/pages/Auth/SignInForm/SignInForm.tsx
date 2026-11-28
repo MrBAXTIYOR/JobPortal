@@ -9,7 +9,6 @@ const SignInForm = () => {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    // Handle sign in logic here
   };
 
   return (
